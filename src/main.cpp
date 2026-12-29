@@ -64,7 +64,12 @@ int main()
   }
 
   // set LEDs to a nice color
-  allLEDsToColor(CRGB::FairyLight);
+  // FairyLight (too white)
+  // BurlyWood (also too white)
+  // Goldenrod (nice warm white)
+  // Orange1 (too yellow), better use Orange4
+  // https://github.com/FastLED/FastLED/wiki/Pixel-reference#predefined-colors-list
+  allLEDsToColor(CRGB::Goldenrod);
 
   // idle forever
   for (;;) {
